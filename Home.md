@@ -1,7 +1,7 @@
 # Internet Explorer 
 IE will require additional configuration: https://github.com/SeleniumHQ/selenium/wiki/InternetExplorerDriver#required-configuration.
 
-Use powershell to update the registry setting to do this:
+Use powershell to update the registry settings:
 ```
 # enable protected mode for each zone
 Set-ItemProperty -Path "HKLM:\SOFTWARE\Microsoft\Active Setup\Installed Components\ChefIE_Zone1_2500" -Name "Version" -Type String -Value "[System.Math]::Round((Get-Date -Date ((Get-Date).ToUniversalTime()) -UFormat %s))"
